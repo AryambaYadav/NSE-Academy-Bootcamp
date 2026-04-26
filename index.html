@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSE Academy - Bootcamp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>
+                NSE Academy
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7">
+                    <div class="hero-content animate-fade-in">
+                        <div class="hero-badge">
+                            <i class="fas fa-star me-2"></i>
+                            BOOTCAMP
+                        </div>
+                        <h1 class="hero-title">
+                            Internal Audit 
+                            <span>Practices</span>
+                        </h1>
+                        <div class="hero-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>One Month</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-video"></i>
+                                <span>Live Online</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Weekends</span>
+                            </div>
+                        </div>
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Virtual Practical Experience</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Master Class on Applications of AI</span>
+                            </div>
+                        </div>
+                        <div class="hero-start-date">
+                            <div class="start-label">Starts on</div>
+                            <div class="start-date">March 2025</div>
+                        </div>
+                        <a href="register.html" class="btn btn-hero">
+                            <span>REGISTER NOW</span>
+                            <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-visual animate-slide-in">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1568333261345-0918efdce2d9?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Internal Audit Professional" class="img-fluid rounded-3 shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Insights Section -->
+    <section id="market" class="market-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="section-content animate-on-scroll">
+                        <h2 class="section-title">
+                            The Growing Importance of
+                            <span class="text-gradient">Internal Audit in India</span>
+                        </h2>
+                        <p class="section-description">
+                            As organizations embrace technological innovations, internal audit functions are transforming their strategies beyond assurance, offering valuable insights on critical business challenges and proactively anticipating risks.
+                        </p>
+                        <div class="market-image mt-4">
+                            <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Business Growth" class="img-fluid rounded-3 shadow">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="market-stats animate-on-scroll">
+                        <div class="stat-card">
+                            <div class="stat-year">2022</div>
+                            <div class="stat-amount" data-target="35.43">$35.43 bn</div>
+                        </div>
+                        <div class="stat-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="stat-card highlight">
+                            <div class="stat-year">2028</div>
+                            <div class="stat-amount" data-target="47.92">$47.92 bn</div>
+                            <div class="stat-label">(Estimate)</div>
+                            <div class="stat-label">CAGR Forecast 5.16%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Overview -->
+    <section class="quick-overview py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="overview-content animate-on-scroll">
+                        <div class="section-badge">BOOTCAMP</div>
+                        <h2 class="section-title">Internal Audit Practices</h2>
+                        <div class="bootcamp-meta">
+                            <span>One month</span> | <span>Live Online</span> | <span>Weekends</span>
+                        </div>
+                        <p class="section-description">
+                            Understand the internal audit practices from planning to execution, reporting, governance, risk management, and control. Gain exposure to global audit frameworks like ISPPIA, COSO, and COBIT.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="about.html" class="btn btn-outline-primary me-3">Learn More</a>
+                            <a href="register.html" class="btn btn-primary">Register Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="overview-image animate-on-scroll">
+                        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Audit Training" class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structure Overview -->
+    <section class="structure-overview py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title animate-on-scroll">Program Structure</h2>
+                <p class="section-description animate-on-scroll">A well-designed curriculum that combines theory, practice,
+                    and real-world application</p>
+            </div>
+    
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="structure-card animate-on-scroll">
+                        <div class="structure-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h5>Live Online Modules</h5>
+                        <ul class="structure-details">
+                            <li>One month | 8 Weekends</li>
+                            <li>SAT & SUN</li>
+                            <li>32 hours</li>
+                            <li>6:30 PM to 10:30 PM IST</li>
+                            <li>Access to Recordings</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="structure-card animate-on-scroll">
+                        <div class="structure-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h5>Master Class</h5>
+                        <ul class="structure-details">
+                            <li>2 hours</li>
+                            <li>Live</li>
+                            <li>Online</li>
+                            <li>Applications of AI</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="structure-card animate-on-scroll">
+                        <div class="structure-icon">
+                            <i class="fas fa-virtual-reality"></i>
+                        </div>
+                        <h5>Virtual Practical Experience</h5>
+                        <ul class="structure-details">
+                            <li>Live | Online</li>
+                            <li>Practical</li>
+                            <li>30 days</li>
+                            <li>Certificate upon completion</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="structure-card animate-on-scroll">
+                        <div class="structure-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h5>Assessments</h5>
+                        <ul class="structure-details">
+                            <li>Online</li>
+                            <li>Summative Assessment</li>
+                            <li>Certificate of Completion</li>
+                            <li>Certificate of Participation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="text-center mt-5">
+                <div class="bootcamp-schedule animate-on-scroll">
+                    <h4>Bootcamp starting March 2025</h4>
+                    <p class="schedule-details">Saturday & Sunday | 6:30 PM to 10:30 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Syllabus -->
+    <section class="syllabus-section py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5 animate-on-scroll">Detailed Syllabus</h2>
+    
+            <div class="syllabus-accordion">
+                <div class="accordion" id="syllabusAccordion">
+                    <!-- Module 1 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module1">
+                                <i class="fas fa-foundation me-3"></i>
+                                <strong>Foundations of Internal Auditing</strong>
+                            </button>
+                        </h2>
+                        <div id="module1" class="accordion-collapse collapse show" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Introduction to Internal Auditing</li>
+                                            <li>Internal Audit Standards</li>
+                                            <li>The Internal Audit Process</li>
+                                            <li>Risk Management and Internal Auditing</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Ethical Considerations in Internal Auditing</li>
+                                            <li>Types of Audits</li>
+                                            <li>Audit Tools and Techniques</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 2 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module2">
+                                <i class="fas fa-key me-3"></i>
+                                <strong>Key Auditing Principles</strong>
+                            </button>
+                        </h2>
+                        <div id="module2" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Introduction to Auditing Principles</li>
+                                            <li>5Ps and 5Cs of Internal Audit</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Auditing Standards and Frameworks</li>
+                                            <li>Overview of 15 Guiding Principles of Internal Auditing</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 3 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module3">
+                                <i class="fas fa-shield-alt me-3"></i>
+                                <strong>Governance, Risk Management & Control</strong>
+                            </button>
+                        </h2>
+                        <div id="module3" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Introduction to Corporate Governance</li>
+                                            <li>Roles and Responsibilities</li>
+                                            <li>Ethics and Corporate Responsibility</li>
+                                            <li>Governance Policies and Procedures</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Risk Identification, Risk Assessment and Analysis</li>
+                                            <li>Risk Mitigation Strategies</li>
+                                            <li>Fraud Prevention and Detection</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 4 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module4">
+                                <i class="fas fa-users-cog me-3"></i>
+                                <strong>Managing the Internal Audit Activity</strong>
+                            </button>
+                        </h2>
+                        <div id="module4" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Introduction to Internal Audit Activity</li>
+                                            <li>Stakeholder Engagement</li>
+                                            <li>Managing the Audit Team</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Quality Assurance and Improvement</li>
+                                            <li>Collaboration with External Auditors</li>
+                                            <li>Finalizing the Audit Engagement Letter</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 5 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module5">
+                                <i class="fas fa-clipboard-list me-3"></i>
+                                <strong>Planning the Audit Engagement</strong>
+                            </button>
+                        </h2>
+                        <div id="module5" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Understanding the Audit Objectives</li>
+                                            <li>Identifying and Assessing Risks</li>
+                                            <li>Establishing the Audit Scope</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Developing the Audit Plan</li>
+                                            <li>Gathering Background Information</li>
+                                            <li>Preparing the Audit Work Program</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 6 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module6">
+                                <i class="fas fa-search me-3"></i>
+                                <strong>Performing the Audit Engagement</strong>
+                            </button>
+                        </h2>
+                        <div id="module6" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Conducting a Pre-Audit Meeting</li>
+                                            <li>Conducting the Internal Audit</li>
+                                            <li>Using Technology in Internal Auditing</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Fraud Detection and Prevention</li>
+                                            <li>Audit Follow-up and Continuous Monitoring</li>
+                                            <li>Benchmarking and Best Practices</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 7 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module7">
+                                <i class="fas fa-comments me-3"></i>
+                                <strong>Communicating Audit Results</strong>
+                            </button>
+                        </h2>
+                        <div id="module7" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Understanding Your Audience</li>
+                                            <li>Structuring Audit Reports</li>
+                                            <li>Effective Communication Techniques</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Conflict Resolution and Negotiation</li>
+                                            <li>Leveraging Technology in Audit Communication</li>
+                                            <li>Cultural Sensitivity in Communication</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 8 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module8">
+                                <i class="fas fa-chart-line me-3"></i>
+                                <strong>Business Acumen and Financial Management</strong>
+                            </button>
+                        </h2>
+                        <div id="module8" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Understanding Organizational Objectives</li>
+                                            <li>Industry and Market Analysis</li>
+                                            <li>Financial Statement Analysis</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Budgeting and Forecasting</li>
+                                            <li>Investment Appraisal</li>
+                                            <li>Financial Risk Management</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 9 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module9">
+                                <i class="fas fa-lock me-3"></i>
+                                <strong>Information Security and Technology</strong>
+                            </button>
+                        </h2>
+                        <div id="module9" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>The Importance of Information Security in Auditing</li>
+                                            <li>Technological Advancement in Auditing</li>
+                                            <li>Challenges Auditors face in the Digital Age</li>
+                                            <li>The Integration of Cybersecurity into Audit Process</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Best Practice for Auditors in Safeguarding Information</li>
+                                            <li>Cybersecurity Compliance and Regulatory Frameworks</li>
+                                            <li>Auditor Role in Evaluating Third Party Cybersecurity Risks</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Module 10 -->
+                    <div class="accordion-item animate-on-scroll">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#module10">
+                                <i class="fas fa-trending-up me-3"></i>
+                                <strong>Industry Trends, Practices, Ethics & Technology</strong>
+                            </button>
+                        </h2>
+                        <div id="module10" class="accordion-collapse collapse" data-bs-parent="#syllabusAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Understanding of Industry Trends</li>
+                                            <li>Evolving Business Practices</li>
+                                            <li>Sector-specific Innovations and Practices</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="syllabus-list">
+                                            <li>Technological Innovations and their Ethical Implications</li>
+                                            <li>Sustainability as a Core Competency</li>
+                                            <li>Ethics in Industry</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Special Components -->
+    <section class="special-components py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5 animate-on-scroll">Special Components</h2>
+    
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="component-card animate-on-scroll">
+                        <div class="component-header">
+                            <div class="component-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h4>Master Class on Applications of AI in Internal Audit</h4>
+                            <span class="duration-badge">2 hours</span>
+                        </div>
+                        <div class="component-content">
+                            <p>Learn how AI-driven tools like machine learning and predictive analytics enhance
+                                decision-making, improve internal audit assessment, and streamline internal audit practices.
+                            </p>
+                            <div class="component-image">
+                                <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="AI in Audit" class="img-fluid rounded-3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="component-card animate-on-scroll">
+                        <div class="component-header">
+                            <div class="component-icon">
+                                <i class="fas fa-virtual-reality"></i>
+                            </div>
+                            <h4>Virtual Practical Experience (VPE)</h4>
+                            <span class="duration-badge">30 days</span>
+                        </div>
+                        <div class="component-content">
+                            <p>An immersive learning opportunity. Gain practical skills by applying the concepts of internal
+                                auditing in a controlled, virtual environment to mirror industry practices. A flexible and
+                                innovative learning approach that helps you build confidence and enhance problem-solving
+                                abilities.</p>
+                            <div class="vpe-features">
+                                <ul class="feature-list">
+                                    <li><i class="fas fa-check"></i> Live project report</li>
+                                    <li><i class="fas fa-check"></i> Analysis and presentation</li>
+                                    <li><i class="fas fa-check"></i> Certificate upon successful completion</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Section -->
+    <section class="instructors-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title animate-on-scroll">Meet Your Instructors</h2>
+                <p class="section-description animate-on-scroll">Industry experts with decades of experience in internal
+                    audit and risk management</p>
+            </div>
+    
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="instructor-card-detailed animate-on-scroll">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar-large">
+                                <img src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                    alt="Aashish Gupta" class="img-fluid rounded-circle">
+                            </div>
+                            <div class="instructor-info">
+                                <h3>AASHISH GUPTA</h3>
+                                <p class="instructor-title">Partner | Grant Thornton Bharat</p>
+                                <div class="instructor-badges">
+                                    <span class="badge bg-primary">25+ Years Experience</span>
+                                    <span class="badge bg-success">Internal Audit Specialist</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="instructor-description">
+                            <p>A specialist in Internal Audit, Enterprise Risk Management, Operating Process Transformation,
+                                SOP development and Internal Financial Controls with 25+ years of experience in risk
+                                consulting and business process transformation and a proven track record of strengthening
+                                the governance of companies in India, the US, the UK, the Middle East, and Africa in
+                                partnership with Audit Committees.</p>
+                        </div>
+                        <div class="instructor-expertise">
+                            <h6>Areas of Expertise:</h6>
+                            <ul class="expertise-list">
+                                <li><i class="fas fa-check-circle"></i> Internal Audit & Risk Management</li>
+                                <li><i class="fas fa-check-circle"></i> Enterprise Risk Management</li>
+                                <li><i class="fas fa-check-circle"></i> Process Transformation</li>
+                                <li><i class="fas fa-check-circle"></i> Internal Financial Controls</li>
+                                <li><i class="fas fa-check-circle"></i> Corporate Governance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col-lg-6">
+                    <div class="instructor-card-detailed animate-on-scroll">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar-large">
+                                <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400"
+                                    alt="Prateek Aggarwal" class="img-fluid rounded-circle">
+                            </div>
+                            <div class="instructor-info">
+                                <h3>PRATEEK AGGARWAL</h3>
+                                <p class="instructor-title">Director | Grant Thornton Bharat</p>
+                                <div class="instructor-badges">
+                                    <span class="badge bg-primary">15+ Years Experience</span>
+                                    <span class="badge bg-warning">Certified Internal Auditor</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="instructor-description">
+                            <p>A Chartered Accountant and Certified Internal Auditor with 15+ years in internal audit,
+                                governance, and compliance audits, risk assessment, business process improvement,
+                                re-engineering, SOP preparation, and cost rationalization for various Indian and
+                                multinational companies.</p>
+                        </div>
+                        <div class="instructor-expertise">
+                            <h6>Areas of Expertise:</h6>
+                            <ul class="expertise-list">
+                                <li><i class="fas fa-check-circle"></i> Internal Audit & Compliance</li>
+                                <li><i class="fas fa-check-circle"></i> Risk Assessment</li>
+                                <li><i class="fas fa-check-circle"></i> Business Process Improvement</li>
+                                <li><i class="fas fa-check-circle"></i> SOP Development</li>
+                                <li><i class="fas fa-check-circle"></i> Cost Rationalization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ERP Skills Section -->
+    <section class="erp-skills-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="skills-content animate-on-scroll">
+                        <h2 class="section-title">Technical Expertise</h2>
+                        <p class="section-description">Our instructors bring extensive experience with industry-leading ERP
+                            systems and audit tools, ensuring you learn the most relevant and practical skills.</p>
+                        <div class="skills-image mt-4">
+                            <img src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800"
+                                alt="ERP Systems" class="img-fluid rounded-3 shadow">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="erp-skills animate-on-scroll">
+                        <h6>ERP Software Skills:</h6>
+                        <div class="skills-tags">
+                            <span class="skill-tag">SAP</span>
+                            <span class="skill-tag">Oracle</span>
+                            <span class="skill-tag">SUN</span>
+                            <span class="skill-tag">IDS</span>
+                            <span class="skill-tag">Opera</span>
+                            <span class="skill-tag">Iscala</span>
+                            <span class="skill-tag">Navision</span>
+                            <span class="skill-tag">Tally</span>
+                            <span class="skill-tag">CRM (Salesforce)</span>
+                            <span class="skill-tag">& more</span>
+                        </div>
+    
+                        <div class="additional-skills mt-4">
+                            <h6>Additional Technical Skills:</h6>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <span>Data Analytics</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-robot"></i>
+                                    <span>AI & Automation</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Cybersecurity</span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fas fa-database"></i>
+                                    <span>Database Management</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Teaching Methodology -->
+    <section class="methodology-section py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5 animate-on-scroll">Teaching Methodology</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="methodology-card animate-on-scroll">
+                        <div class="methodology-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h5>Interactive Sessions</h5>
+                        <p>Engaging live sessions with real-time Q&A and discussions</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="methodology-card animate-on-scroll">
+                        <div class="methodology-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h5>Practical Exercises</h5>
+                        <p>Hands-on exercises using real-world audit scenarios</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="methodology-card animate-on-scroll">
+                        <div class="methodology-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5>Case Studies</h5>
+                        <p>Analysis of actual audit cases and industry examples</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="methodology-card animate-on-scroll">
+                        <div class="methodology-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h5>Mentorship</h5>
+                        <p>Personalized guidance and career advice from experts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container text-center">
+            <h2 class="section-title text-white mb-4">Learn from the Best</h2>
+            <p class="section-description text-white mb-4">Join our expert instructors and advance your internal audit
+                career</p>
+            <a href="register.html" class="btn btn-hero">
+                <span>REGISTER NOW</span>
+                <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h5>About NSE Academy</h5>
+                    <p>NSE Academy Ltd. is a wholly owned subsidiary of the National Stock Exchange (NSE). NSE Academy enables next-gen BFSI and FinTech professionals with industry-aligned skills through capacity-building programs and certification courses.</p>
+                </div>
+                <div class="col-lg-6">
+                    <h5>About Grant Thornton</h5>
+                    <p>Grant Thornton Bharat is truly a global organization with 62,000+ people in more than 130 countries. The organization serves India region with 13 offices in all major cities with more than 15,000 people.</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 NSE Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

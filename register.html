@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSE Academy - Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>
+                NSE Academy
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="page-title animate-fade-in">Register Now</h1>
+                    <p class="page-subtitle animate-fade-in">Secure your spot in the Internal Audit Practices Bootcamp
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Registration" class="img-fluid rounded-3 shadow animate-slide-in">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title animate-on-scroll">Register for the Bootcamp</h2>
+                        <!-- <div class="fee-info animate-on-scroll">
+                            <h3 class="fee-amount">₹30,000/- <span class="fee-note">plus GST</span></h3>
+                            <p>Enhance your learning journey by enrolling with your team/colleagues</p>
+                            <p><small>Contact NSE Academy for Corporate Pricing and Scholarships</small></p>
+                        </div> -->
+                    </div>
+
+                    <div class="registration-form-container animate-on-scroll">
+                        <form id="registrationForm" class="registration-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                    <div class="invalid-feedback">Please provide a valid first name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                    <div class="invalid-feedback">Please provide a valid last name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    <div class="invalid-feedback">Please provide a valid phone number.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="organization" class="form-label">Organization/Company</label>
+                                    <input type="text" class="form-control" id="organization" name="organization">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="designation" class="form-label">Designation</label>
+                                    <input type="text" class="form-control" id="designation" name="designation">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="experience" class="form-label">Years of Experience</label>
+                                    <select class="form-select" id="experience" name="experience">
+                                        <option value="">Select Experience</option>
+                                        <option value="0-2">0-2 years</option>
+                                        <option value="3-5">3-5 years</option>
+                                        <option value="6-10">6-10 years</option>
+                                        <option value="11-15">11-15 years</option>
+                                        <option value="15+">15+ years</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="background" class="form-label">Professional Background</label>
+                                    <select class="form-select" id="background" name="background">
+                                        <option value="">Select Background</option>
+                                        <option value="Risk Management Professional">Risk Management Professional
+                                        </option>
+                                        <option value="Compliance Professional">Compliance Professional</option>
+                                        <option value="Finance Manager/Controller">Finance Manager/Controller</option>
+                                        <option value="Corporate Governance Professional">Corporate Governance
+                                            Professional</option>
+                                        <option value="Auditing Aspirant">Auditing Aspirant</option>
+                                        <option value="CA Student">CA Student</option>
+                                        <option value="CS Student">CS Student</option>
+                                        <option value="Management Student">Management Student</option>
+                                        <option value="Commerce Student">Commerce Student</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="motivation" class="form-label">Why are you interested in this
+                                        bootcamp?</label>
+                                    <textarea class="form-control" id="motivation" name="motivation"
+                                        rows="3"></textarea>
+                                </div>
+                                <!-- <div class="col-12">
+                                    <div class="disclaimer-section">
+                                        <h6>Disclaimers</h6>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="disclaimer1"
+                                                name="disclaimers" required>
+                                            <label class="form-check-label disclaimer-text" for="disclaimer1">
+                                                I understand that NSE Academy does not assure, warrant, guarantee, or
+                                                promise any job/placement/advancement to any participant.
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="disclaimer2"
+                                                name="disclaimers" required>
+                                            <label class="form-check-label disclaimer-text" for="disclaimer2">
+                                                I acknowledge that the fee paid is non-transferable and non-refundable.
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="disclaimer3"
+                                                name="disclaimers" required>
+                                            <label class="form-check-label disclaimer-text" for="disclaimer3">
+                                                I understand that course content may be modified by NSE Academy in the
+                                                best interest of participants.
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="disclaimer4"
+                                                name="disclaimers" required>
+                                            <label class="form-check-label disclaimer-text" for="disclaimer4">
+                                                I acknowledge that Grant Thornton Bharat LLP does not assure, warrant,
+                                                guarantee, or promise any job/placement/advancement to any participant.
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div> -->
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-register">
+                                        <span class="btn-text">REGISTER NOW</span>
+                                        <span class="btn-loading d-none">
+                                            <i class="fas fa-spinner fa-spin me-2"></i>
+                                            Processing...
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Benefits -->
+    <section class="benefits-section py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5 animate-on-scroll">Why Choose This Bootcamp?</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h5>Joint Certification</h5>
+                        <p>Get certified by NSE Academy and Grant Thornton Bharat</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5>Expert Instructors</h5>
+                        <p>Learn from industry leaders with 25+ years of experience</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h5>Practical Experience</h5>
+                        <p>30-day virtual practical experience with real-world scenarios</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h5>AI Master Class</h5>
+                        <p>Special session on AI applications in internal audit</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h5>Flexible Schedule</h5>
+                        <p>Weekend classes designed for working professionals</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card animate-on-scroll">
+                        <div class="benefit-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h5>Networking</h5>
+                        <p>Connect with peers and industry professionals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-4">
+        <div class="container">
+            <div class="text-center">
+                <h5>For more information, contact</h5>
+                <div class="contact-info">
+                    <p><strong>NSE Academy</strong></p>
+                    <p><i class="fas fa-phone me-2"></i>86557647412</p>
+                    <p><i class="fas fa-envelope me-2"></i>pratikshak@nse.co.in</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h5>About NSE Academy</h5>
+                    <p>NSE Academy Ltd. is a wholly owned subsidiary of the National Stock Exchange (NSE). NSE Academy
+                        enables next-gen BFSI and FinTech professionals with industry-aligned skills through
+                        capacity-building programs and certification courses.</p>
+                </div>
+                <div class="col-lg-6">
+                    <h5>About Grant Thornton</h5>
+                    <p>Grant Thornton Bharat is truly a global organization with 62,000+ people in more than 130
+                        countries. The organization serves India region with 13 offices in all major cities with more
+                        than 15,000 people.</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 NSE Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Screen -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="successModalLabel">
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        Registration Successful!
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="success-icon mb-3">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>Welcome to NSE Academy!</h4>
+                    <p>Thank you for registering for the Internal Audit Practices Bootcamp. We've received your
+                        application and will contact you soon with further details.</p>
+                    <div class="next-steps mt-4">
+                        <h6>What's Next?</h6>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-envelope me-2"></i>Confirmation email within 24 hours</li>
+                            <li><i class="fas fa-phone me-2"></i>Our team will contact you for payment</li>
+                            <li><i class="fas fa-calendar me-2"></i>Course details and schedule</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Got it!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
